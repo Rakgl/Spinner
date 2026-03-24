@@ -1,0 +1,50 @@
+{
+  "enterprise": {
+    "prizes": [
+      { "name": "🎫 Voucher 5%", "image": "", "percentage": 20 },
+      { "name": "🎫 Voucher 10%", "image": "", "percentage": 10 },
+      { "name": "🎫 Voucher 15%", "image": "", "percentage": 5 },
+      { "name": "🛍️ ADITI Tote Bag", "image": "", "percentage": 10 },
+      { "name": "🍼 ADITI Bottle", "image": "", "percentage": 8 },
+      { "name": "✨ Stickers", "image": "", "percentage": 25 },
+      { "name": "🌟 You are amazing!", "image": "", "percentage": 11 },
+      { "name": "🙏 Thank you for visiting", "image": "", "percentage": 11 }
+    ]
+  },
+  "student": {
+    "prizes": [
+      { "name": "🎓 Scholarship 20%", "image": "", "percentage": 15 },
+      { "name": "🎓 Scholarship 30%", "image": "", "percentage": 12 },
+      { "name": "🎓 Scholarship 50%", "image": "", "percentage": 6 },
+      { "name": "👑 Scholarship 100%", "image": "", "percentage": 1 },
+      { "name": "🛍️ ADITI Tote Bag", "image": "", "percentage": 10 },
+      { "name": "🍼 ADITI Bottle", "image": "", "percentage": 8 },
+      { "name": "✨ Stickers", "image": "", "percentage": 28 },
+      { "name": "🌟 You are amazing!", "image": "", "percentage": 10 },
+      { "name": "🙏 Thank you for visiting", "image": "", "percentage": 10 }
+    ]
+  },
+  "colors": ["#9A0C26", "#FAFAFA"],
+  "backgroundUrl": "https://i.ibb.co/VprFLDMF/image.png",
+  "prizeBannerUrl": "",
+  "ads": [
+    {
+      "name": "Ad 1",
+      "url": "https://scontent.fpnh5-3.fna.fbcdn.net/v/t39.30808-6/557870462_693596950437771_6329402674485955546_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=7b2446&oh=00_Afw4gYazUODeI-XEx6p9vEAMiVSByvC9YwK3ubnxLN6hgQ&oe=69AF5370"
+    },
+    {
+      "name": "Ad 2",
+      "url": "https://scontent.fpnh5-2.fna.fbcdn.net/v/t39.30808-6/582799897_734628759667923_8036960359588494760_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=13d280&oh=00_AfxVKP599OL7KtjpIWUoWPdkkNI3CjQBLwN_XlAWyQxFEQ&oe=69AF59F5"
+    }
+  ],
+  "logo": [
+    {
+      "name": "Academy",
+      "url": "https://i.ibb.co/4nY5QTff/ADITI-Academy-2.png"
+    },
+    {
+      "name": "ADITI",
+      "url": "http://asset.aditi.com.kh/images/logo/6350fb1789751.png"
+    }
+  ]
+}
